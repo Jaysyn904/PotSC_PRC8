@@ -1,0 +1,1134 @@
+{
+  "__data_type": "ITP ",
+  "MAIN": {
+    "type": "list",
+    "value": [
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 6
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6694
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 13
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 63289
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 12
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 62487
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 7
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 62483
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 5
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Umberlant Chant"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_umbrlchant"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 62482
+        }
+      },
+      {
+        "__struct_id": 0,
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 0
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "snd_beastroar"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "snd_beastroar"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6688
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 1
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry001"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry002"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry003"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry004"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry004"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry005"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry005"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry006"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry006"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry007"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry007"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry008"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry008"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry009"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry009"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry010"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry010"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry011"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry011"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry012"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry012"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry013"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry013"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry014"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry014"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry015"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry015"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry016"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry016"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry017"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry017"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry018"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry018"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry019"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry019"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry020"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry020"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry021"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry021"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry022"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry022"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry023"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry023"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry024"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry024"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry025"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry025"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry026"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry026"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry027"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry027"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry028"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry028"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry029"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry029"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry030"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry030"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry031"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry031"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry032"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry032"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry033"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry033"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry034"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry034"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry035"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry035"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry036"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry036"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry037"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry037"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry038"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry038"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry039"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry039"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry040"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry040"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry041"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry041"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry042"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry042"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry043"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry043"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry044"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry044"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry045"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry045"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry046"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry046"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry047"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry047"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry048"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry048"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry049"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry049"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry050"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry050"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry051"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry051"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry052"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry052"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry053"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry053"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry054"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry054"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry055"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry055"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry056"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry056"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry057"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry057"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry058"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry058"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry059"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry059"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry060"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry060"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry061"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry061"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "pp1_allendry062"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "pp1_allendry062"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6689
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 2
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_chisel"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_chisel"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_claybreak"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_claybreak"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_electric"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_electric"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_hammer"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_hammer"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_minepick1"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_minepick1"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_minepick2"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_minepick2"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_pain01"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_pain01"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_pain02"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_pain02"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_pain03"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_pain03"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_pain04"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_pain04"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_pain05"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_pain05"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_pain06"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_pain06"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_pain07"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_pain07"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_pain08"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_pain08"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_pain09"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_pain09"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_ropepully"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_ropepully"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_sawing1"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_sawing1"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_sawing2"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_sawing2"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_sawing3"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_sawing3"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_whistle1"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_whistle1"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "xpm_whistle2"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "xpm_whistle2"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6690
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 3
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Gangplank Splash"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "as_na_splash1"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Gangplank Teleport In"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "as_mg_telepin1"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Gangplank Teleport Out"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "as_mg_telepout1"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6691
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 4
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6692
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6687
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 8
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 62484
+        }
+      }
+    ]
+  }
+}

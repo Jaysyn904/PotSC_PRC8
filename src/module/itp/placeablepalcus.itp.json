@@ -1,0 +1,2608 @@
+{
+  "__data_type": "ITP ",
+  "MAIN": {
+    "type": "list",
+    "value": [
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 7
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6783
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 22
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 111663
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 6
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "a0_potsc_cutchest"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a0_potsc_cutches"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "a2_willychest"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 5348
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "xchst_plc"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 5348
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Driftwood"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a1_driftwood"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Mysterious Mechanism"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_floatingorb"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Null Psionics Field Chest"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "npf_keep_chest"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Palm Tree"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a1_palmfron"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Utnal's Trove"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a1_chsttnls"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6782
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 8
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Blue Barricade"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_blbrrcd"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Blue Obelisk"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_a3_srcblue"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Blue Sparks"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_sprlk_blue"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Green Barricade"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_grnbrrcd"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Green Obelisk"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_a3_srcgreen"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Green Sparks"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_sprlk_green"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Red Barricade"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_redbrrcd"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Red Obelisk"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_a3_srcred"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Red Sparks"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_sprlk_red"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "White Barricade"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_prplbrrcd"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "White Obelisk"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_a3_srcpurple"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "White Sparks"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_sprlk_white"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6784
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 9
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Altar"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "codi_sam_altar"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Bilge Pump"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "pllrlever1"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Darkness surrounds you..."
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a1_convobj"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Gangplank"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_gangplank"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Ladder"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_escape"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Monster Controller"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_controller01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Mysterious Statue"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a0_mysterystat"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Oil Fountain"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_oilsource"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Patched Hole"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_holeplug"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Pirate X"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "potsc_plcx"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Portal"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a2_tem_portspawn"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "potsc_polystndn"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "potsc_polystndn"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Repair Planking"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_pilebrds"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Rumrunning Ladder"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a2_wwladder"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Sacred Fire"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a1_trogfire"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "SIGIL DEBUG LEVEL - DO NOT USE"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "test_lever"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Small Hole"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_seigehole"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Stone Tile"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a2_tile"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "The Dweller"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_monster"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tunnel Opening"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "bdd_tunnel"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "VFX_Storage"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_vfx_storage"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Wall of Iron"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "prc_walliron"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Water"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_sgwater"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Water Placable (Sewers)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "vfxplc_sewer"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Water Placable (Tropical)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "vfxplc_tropic"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Window"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a2_wwwindow"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 1592
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 10
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Blue Arrow"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a2puz_bluarrow"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Empty Bucket"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a1_plcbucket"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Glowing Sigil"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_sigil"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Green Arrow"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a2puz_grnarrow"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "hidden_wall_t001"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 95216
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Mordenkainen's Magnificent Mansion"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "mordsmansent"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Red Arrow"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a2puz_redarrow"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Restful Bed"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "restfulbed"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Restful Bed"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "restfulbed001"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Restful Bed Roll"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "restfulbedroll"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Restful Campsite"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "campingbedroll"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Restful Cot"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "restfulcot"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Sacred Wood"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "altrevil002"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Sea Statue"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_fishstatue"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Shrine of Umberlee"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a2_shrine"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Shrine of Umberlee"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_umbrshrine"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6785
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 11
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Boulder"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "boulder"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Kelp 1 Large"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_kelp01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Kelp 1 Medium"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_kelp02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Kelp 1 Small"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_kelp03"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Kelp 2 Large"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_kelp2_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Kelp 2 Medium"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_kelp2_02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Kelp 2 Small"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_kelp2_03"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Kelp 3 Large"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_kelp3_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Kelp 3 Medium"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_kelp3_02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Kelp 3 Small"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_kelp3_03"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Polyp"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "bdd_polyp"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Puddle"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_plankpuddle"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "School of Fish 1"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_fish01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "School of Fish 2"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_fish02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "School of Fish 3"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_fish03"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Wildflowers"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a2_plcflower"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6786
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 12
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Pirate Pennant"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "piratepenant"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Umberlant Pennant"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "umberlantpenant"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6787
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 14
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 9122
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 15
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "x2_secret_door"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 95214
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "sp_plc_symbol"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 16790080
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 9128
+        }
+      },
+      {
+        "__struct_id": 0,
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 0
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "a1_cutplc1a"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a1_cutplc1a"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "a1_cutplc1b"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a1_cutplc1b"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "a1_cutplc2a"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a1_cutplc2a"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "a1_cutplc2b"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a1_cutplc2b"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "a1_cutraft"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a1_cutraft"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Deepstone Pillar"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "prc_dpst_pillar"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "prc_invisobj"
+                    },
+                    "STRREF": {
+                      "type": "dword",
+                      "value": 5800
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "prc_ess_research"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "prc_ess_research"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "prgt_invis"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "prgt_invis"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Tasina Alcrest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "talk_tasina"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Treasure Map"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_plcmp"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Trog Shrine"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "trogstuff1"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Umberlant Acolyte"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "talk_acolyte"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6688
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 1
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "LichCrafting"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "lichcrafting"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Poly the Parrot"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a0_poly"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6689
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 2
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "The Midnight Rose"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a2_midrose_back"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "The Midnight Rose"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a2_midrose_front"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "The Midnight Rose"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a2_midrose_mid"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6690
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 3
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6691
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 4
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Barnacle-Covered Obelisk"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "algaeobelisk"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Barnacle-Covered Rock"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "algaerock001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Barnacle-Covered Rock"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "algaerock002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Barnacle-Covered Rock"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "algaerock003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Barnacle-Covered Rock"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "algaerock004"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Barnacle-Covered Rock"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "algaerock005"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Barnacle-Covered Throne"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "algaethrone"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Boardwalk"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "raft"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_bkshlf"
+                    },
+                    "STRREF": {
+                      "type": "dword",
+                      "value": 14576
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_bkshlf2"
+                    },
+                    "STRREF": {
+                      "type": "dword",
+                      "value": 14576
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_bkshlf3"
+                    },
+                    "STRREF": {
+                      "type": "dword",
+                      "value": 14576
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Bookshelf"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_bkshlfd"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Bubbles Large"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "bubbles004"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Bubbles Medium"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "bubbles003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Bubbles Small"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "bubbles002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Buried Treasure"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "psc_treasure002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Candle"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "candle"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Coiled Rope"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "coiledrope001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Coiled Rope"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "coiledrope002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Creature Nest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "creaturenest"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Creature Nest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "creaturenest001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Driftwood"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a1_driftwood001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Driftwood"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a1_driftwood002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Driftwood"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a1_driftwood003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Driftwood"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "a1_driftwood004"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Egg"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "egg"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Fishing Net"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "fishingnet"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Floating Candle"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "floatingcandle"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Hung Dwarf"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "hungdwarf"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Kelp 1 Large"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "kelp002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Kelp 1 Medium"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "kelp003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Kelp 1 Small"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "kelp004"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Kelp 2 Large"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "kelp2_002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Kelp 2 Medium"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "kelp2_003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Kelp 2 Small"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "kelp2_004"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Kelp 3 Large"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "kelp3_002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Kelp 3 Medium"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "kelp3_003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Kelp 3 Small"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "kelp3_004"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Large Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_trsr_vhgh"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Marble Table"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "marbletable"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Mid-Sized Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_trsr_med"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Palm Tree"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "palmfrond001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Palm Tree"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "palmfrond002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Palm Tree"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "palmfrond003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Parrot Stand"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "parrotstand"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Pile of Books"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_bkpls"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Pile of Books"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_bkpls001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Pirate Pennant"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "piratepenant001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Puddle"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "puddle"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Puddle"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "puddle002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "School of Fish"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "fish002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Sea Shell"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "seashell001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Sea Shell"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "seashell002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Sea Shell"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "seashell003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Sea Throne"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "seathrone"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Small Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_trsr_low"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Starfish"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "starfish"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Sunken Treasure"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "psc_treasure01"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Troglodyte Shrine"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "troglodyteshrine"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Umberlant Pennant"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "umberlantpena001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Umberlant Shrine"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "umberlantshrine"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6692
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6687
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 13
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tropical Tree02"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tropicaltree02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "TropicalTree"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tropicaltree"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6788
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 16
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 17
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "CRADT_ITEM_TEST_CONTAINER"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "test_crftcont"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Webbed Cocoon"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "potsc_trsr_lo001"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 62485
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 19
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 5836
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 21
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 67585
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 20
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 53151
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 18
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Blackeye's Silver"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_mapchest008"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_map_silver2"
+                    },
+                    "STRREF": {
+                      "type": "dword",
+                      "value": 14576
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Buried Treasure"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "psc_treasure001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Forgotten Notes"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_map_spindrif"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Looted Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_iou_governor"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Looted Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_iou_grogbear"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Looted Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_iou_guard"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Looted Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_iou_prugdush"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Looted Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_mapchest005"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Rascally Pete's Stash"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_map_sewers"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Treasure Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_mapchest001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Treasure Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_mapchest002"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Treasure Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_mapchest003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Treasure Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_mapchest004"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Treasure Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_mapchest006"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Treasure Chest"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_mapchest007"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Treasure Crate"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "plc_mpchst_iotd"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 67132
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 66490
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 5
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Blue Pillar of Light"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "clr_blue"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Bubbles Large"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_bubbles03"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Bubbles Medium"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_bubbles02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Bubbles Small"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_bubbles01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Cyan Pillar of Light"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "clr_cyan"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Force Field"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_a3_feild"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Genesis Entrance Portal"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "genesisportal"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Genesis Exit Portal"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "genesisexit"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Green Pillar of Light"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "clr_green"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Large Flame"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a1_firelrg"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "plc_sparkle"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 14673
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Medium Flame"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a1_firemed"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "a2_portal_lh"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 5670
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "a2_portal_to_lh"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 5670
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Purple Pillar of Light"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "clr_purple"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Red Pillar of Light"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "clr_red"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Return Portal"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "prc_ea_return"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Small Flame"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a1_firesmall"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Strange Portal"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_portal"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Whirlpool"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "a3_whirlpool"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "White Pillar of Light"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "clr_white"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "White Pillar of Light"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "final_light"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Yellow Pillar of Light"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "clr_yellow"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 6781
+        }
+      }
+    ]
+  }
+}

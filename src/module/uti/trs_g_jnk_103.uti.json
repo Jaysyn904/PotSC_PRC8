@@ -1,0 +1,81 @@
+{
+  "__data_type": "UTI ",
+  "AddCost": {
+    "type": "dword",
+    "value": 17
+  },
+  "BaseItem": {
+    "type": "int",
+    "value": 29
+  },
+  "Charges": {
+    "type": "byte",
+    "value": 0
+  },
+  "Comment": {
+    "type": "cexostring",
+    "value": ""
+  },
+  "Cost": {
+    "type": "dword",
+    "value": 17
+  },
+  "Cursed": {
+    "type": "byte",
+    "value": 0
+  },
+  "DescIdentified": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "The Order of the Calming Wave is a monastic order devoted to following the principles established by Valkur, God of Sails. The monks of this order are explorers, adventurers and sailors. This is one of the many proselytizing texts written by the Order and used to illustrate their monastic philosophy.\n\nValkur says: If humankind is to expand its reach, daring men and women must defy the odds and achieve the impossible.\n\nSo consider this tale: The trap was difficult to detect and nearly impossible to disarm, as dwarven traps are bound to be. After nearly an hour of intense concentration, however, Rhistel Erinenen was finally able to dismantle the mechanism. Stepping back, she began to breathe again. The ornate door is covered in dwarven runes that she has seen before but cannot understand. The answers she seeks must lie behind the door.\n\nThe thought that she will soon be where no one has set foot for thousands of years only increases her resolve to pick the lock. As she unpacks her thieves' tools, she can hear faint sounds of scratching on the other side of the door. Considering the door's size, Rhistel cannot fathom how that can be so she takes her Horn of Hearing and places it to her ear.\n\nThe scratching becomes more pronounced, coupled with other sounds. Many more other sounds...\nRhistel unlocks the door.\n"
+    }
+  },
+  "Description": {
+    "type": "cexolocstring",
+    "value": {
+      "0": ""
+    }
+  },
+  "Identified": {
+    "type": "byte",
+    "value": 1
+  },
+  "LocalizedName": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "Valkur's Text for Better Living, v.1"
+    }
+  },
+  "ModelPart1": {
+    "type": "byte",
+    "value": 51
+  },
+  "PaletteID": {
+    "type": "byte",
+    "value": 1
+  },
+  "Plot": {
+    "type": "byte",
+    "value": 0
+  },
+  "PropertiesList": {
+    "type": "list",
+    "value": []
+  },
+  "StackSize": {
+    "type": "word",
+    "value": 1
+  },
+  "Stolen": {
+    "type": "byte",
+    "value": 0
+  },
+  "Tag": {
+    "type": "cexostring",
+    "value": "trs_g_jnk_103"
+  },
+  "TemplateResRef": {
+    "type": "resref",
+    "value": "trs_g_jnk_103"
+  }
+}

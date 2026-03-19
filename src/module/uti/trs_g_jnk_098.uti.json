@@ -1,0 +1,81 @@
+{
+  "__data_type": "UTI ",
+  "AddCost": {
+    "type": "dword",
+    "value": 6
+  },
+  "BaseItem": {
+    "type": "int",
+    "value": 74
+  },
+  "Charges": {
+    "type": "byte",
+    "value": 0
+  },
+  "Comment": {
+    "type": "cexostring",
+    "value": ""
+  },
+  "Cost": {
+    "type": "dword",
+    "value": 7
+  },
+  "Cursed": {
+    "type": "byte",
+    "value": 0
+  },
+  "DescIdentified": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "The Nelanthar Isles are a widely scattered chain of nearly a thousand islands sprinkled from Amn into the Trackless Sea. More than half the islands lack water and are fit only for wrecking ships upon. The hundreds of islands that have drinkable water and can support life are widely contested by foreign powers and the region's inhabitants alike.\n\nThe Nelanthar Isles have always divided Faerun's northern seafarers from its southern waters. With the rise of the mercantile powers of the northern waters -- Amn, Waterdeep, Luskan, and Neverwinter -- traffic through the Nelanthar Isles has burgeoned into a rich stream of trade. That activity, of course, has attracted pirates like a battlefield draws crows.\n\nThe raiders of the Nelanthar Isles live by the winds that fill their sails on the Sea of Swords and die by the gales that occasionally smash them to Umberlee's depths. The pirates here are born into the society's violent cycle and escape only by dying, usually while young."
+    }
+  },
+  "Description": {
+    "type": "cexolocstring",
+    "value": {
+      "0": ""
+    }
+  },
+  "Identified": {
+    "type": "byte",
+    "value": 1
+  },
+  "LocalizedName": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "The Nelanthar Isles"
+    }
+  },
+  "ModelPart1": {
+    "type": "byte",
+    "value": 5
+  },
+  "PaletteID": {
+    "type": "byte",
+    "value": 1
+  },
+  "Plot": {
+    "type": "byte",
+    "value": 0
+  },
+  "PropertiesList": {
+    "type": "list",
+    "value": []
+  },
+  "StackSize": {
+    "type": "word",
+    "value": 1
+  },
+  "Stolen": {
+    "type": "byte",
+    "value": 0
+  },
+  "Tag": {
+    "type": "cexostring",
+    "value": "trs_g_jnk_098"
+  },
+  "TemplateResRef": {
+    "type": "resref",
+    "value": "trs_g_jnk_098"
+  }
+}
