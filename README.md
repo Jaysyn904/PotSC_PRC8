@@ -1,19 +1,15 @@
-# Default Module Template
+# Pirates of the Sword Coast [PRC8]
 
-Repository for the development of the PRC8 version of .....
+Repository for the development of the PRC8 version of Pirates of the Sword Coast.
 
 [Discussion Thread on Discord](https://discord.gg/ca2ru3KxYd)
 
 ## Requirements
 1.) [Nasher](https://github.com/squattingmonk/nasher), installed in your system path.
 
-2.) [Original module resources]()
+2.) [Original module resources](https://store.steampowered.com/app/737002/Neverwinter_Nights_Pirates_of_the_Sword_Coast/)
 
 3.) [PRC8](https://gitea.raptio.us/Jaysyn/PRC8/releases)
-
-3.) [CEP3](https://neverwintervault.org/project/nwnee/hakpak/combined/cep-3-community-expansion-pack)
-
-4.) [CEP2](https://neverwintervault.org/cep)
 
 ## Instructions
 
