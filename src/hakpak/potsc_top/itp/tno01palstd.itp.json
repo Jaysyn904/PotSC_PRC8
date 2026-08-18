@@ -1,0 +1,852 @@
+{
+  "__data_type": "ITP ",
+  "MAIN": {
+    "type": "list",
+    "value": [
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 0
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_r10_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63677
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tall_b01_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63315
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tall_a01_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63362
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 63261
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 1
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Stables_Grass"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m27_02"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 63262
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 2
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "eraser"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63291
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "grass"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63635
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "raiselower"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63292
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "road"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63641
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "stream"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63302
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "trees"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63670
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "water"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 5631
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Ridge"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "ridge"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Bridge"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "bridge"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Castle Wall"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "castlewall"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Village"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "dirt"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Cliffs"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "cliff"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Castle Wall small"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "smallwall"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Cliffs - Sandbank"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "sandbank"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Stone Wall"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "stonewall"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 8282
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 3
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Small Tent 1"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e01_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Small Tent 2"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e01_02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Small Tent 3"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e01_03"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Small Tent 4"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e01_04"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Small Tent 5"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e01_05"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tent 1"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e04_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tent 2"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e04_02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tent 3"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e04_03"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tent 4"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e04_04"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tent 5"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e04_05"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Large Tent 1"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e06_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Large Tent 2"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e06_02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Large Tent 3"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e06_03"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Large Tent 4"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e06_04"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Large Tent 5"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e06_05"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Arena"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e10_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Range"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_e11_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Fisherman 1x1 1"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_v00_03"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Fisherman 1x1 2"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_v00_04"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Ice Cellar"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_v00_09"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Thatched House 1"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_v00_10"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Thatched House 2"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_v00_11"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Thatched House 3"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_v00_12"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Well"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_v00_02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tower, circular path 3x3"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m65_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tower 2x2 A (m70)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m70_01"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 63635
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 4
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "House 2x2 L-shape (m30)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m30_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "House 1x3"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m33_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "House 1x1 Tower 1 (m34)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m34_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "House 1x1 Tower 2 (m63)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m63_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "House 1x1 Tower 3 (m62)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m62_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "House 1x1 Tower 4 (m24)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m24_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "House 1x2 (m59)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m59_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Simple Stage"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m47_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Forge  2x2 (m23)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m23_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "House 2x2 (m26)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m26_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Market Stall 02 (m55)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m55_02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Market Stall 03 (m55)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m55_03"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "House 2x2 (m40)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m40_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tower (m57)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m57_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Inn 2x2 (m38)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m38_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "House, Arcaded 2x2 (m29)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m29_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Granary (m42)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m42_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Inn 1x2 (m37)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m37_02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Stores 1x2 (m41)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m41_02"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Stables 1x2 (m46)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m46_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Tower 2x2 (m71)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_m71_01"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 4974
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 5
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Path Down"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_v80_01"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Cave Entry 1x2"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "tno01_v80_04"
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 63639
+        }
+      }
+    ]
+  }
+}

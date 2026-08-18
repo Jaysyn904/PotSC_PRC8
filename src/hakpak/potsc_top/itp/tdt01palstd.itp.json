@@ -1,0 +1,441 @@
+{
+  "__data_type": "ITP ",
+  "MAIN": {
+    "type": "list",
+    "value": [
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 0
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_o09_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63464
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_o09_02"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63465
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_j07_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63309
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_p06_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 110671
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tall_b01_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63315
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_z20_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63466
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_p11_03"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63467
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_p11_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63468
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_p11_02"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63508
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_p01_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 110670
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_q01_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63473
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_r01_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63474
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tall_a01_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63362
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_o13_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63515
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_p13_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63521
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_p03_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 110681
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_q02_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63485
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_r02_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63486
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 63261
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 1
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_s08_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63472
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_s02_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63476
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_s11_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63477
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_s18_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63478
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_s13_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63479
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_s15_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63480
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_o16_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63482
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_o19_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63484
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_s04_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63487
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "tdt01_s06_01"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63488
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 63262
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ID": {
+          "type": "byte",
+          "value": 2
+        },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "bridge"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63304
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "corridor"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63461
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "doorway"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63463
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "eraser"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63291
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "floor"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63459
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "wall"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 63301
+              }
+            },
+            {
+              "__struct_id": 0,
+              "RESREF": {
+                "type": "resref",
+                "value": "water"
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 5631
+              }
+            }
+          ]
+        },
+        "STRREF": {
+          "type": "dword",
+          "value": 8282
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "__data_type": "UTI ",
+  "AddCost": {
+    "type": "dword",
+    "value": 32
+  },
+  "BaseItem": {
+    "type": "int",
+    "value": 29
+  },
+  "Charges": {
+    "type": "byte",
+    "value": 0
+  },
+  "Comment": {
+    "type": "cexostring",
+    "value": ""
+  },
+  "Cost": {
+    "type": "dword",
+    "value": 32
+  },
+  "Cursed": {
+    "type": "byte",
+    "value": 0
+  },
+  "DescIdentified": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "The Order of the Calming Wave is a monastic order devoted to following the principles established by Valkur, God of Sails. The monks of this order are explorers, adventurers and sailors. This is one of the many proselytizing texts written by the Order and used to illustrate their monastic philosophy.\n\nValkur says: Life is to be lived. Damn the consequences.\n\nAndre La Guerre stares deeply into the eyes of the Lady Sanchester as she finally breaks away from his kiss. Those eyes, as green as flawless emeralds, have captured his heart.\n \nHe did not come to Waterdeep looking to fall in love. He came searching for an agent of the Black Network; an assassin, wizard and saboteur sent to sow dissent and chaos within the City of Splendor and beyond.\n\nInstead he found Lady Ryder Sanchester, born into the wealth and privilege of the city's noble class. She was denied nothing in her youth but she grew into no weak and pampered princess. Andre sees in her the beauty of a fey, the mind of a scholar, the soul of a paladin, and the spirit of a dragon.  But she is also the wife of the man Andre is hunting.\n\nHaving never felt this way about a woman before, Andre considers his love for her to be greater than the number of stars in the sky. He wishes he could tell her how he feels; he must tell her how he feels...\n\nBefore the words can leave his lips, however, they are interrupted by a fierce pounding on her chamber door. An angry voice cries out for her. It is the Lord Sanchester. If Andre is found within, he endangers his own life as well as that of his newfound love, to say nothing of the failure of his mission.\n\nAndre spies the open window. Though he has but one chance to escape, he cannot tear himself away from his lover's side. He draws her close to him for another kiss as the door splinters into a slivered cloud..."
+    }
+  },
+  "Description": {
+    "type": "cexolocstring",
+    "value": {
+      "0": ""
+    }
+  },
+  "Identified": {
+    "type": "byte",
+    "value": 1
+  },
+  "LocalizedName": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "Valkur's Text for Better Living, v.3"
+    }
+  },
+  "ModelPart1": {
+    "type": "byte",
+    "value": 51
+  },
+  "PaletteID": {
+    "type": "byte",
+    "value": 1
+  },
+  "Plot": {
+    "type": "byte",
+    "value": 0
+  },
+  "PropertiesList": {
+    "type": "list",
+    "value": []
+  },
+  "StackSize": {
+    "type": "word",
+    "value": 1
+  },
+  "Stolen": {
+    "type": "byte",
+    "value": 0
+  },
+  "Tag": {
+    "type": "cexostring",
+    "value": "trs_g_jnk_105"
+  },
+  "TemplateResRef": {
+    "type": "resref",
+    "value": "trs_g_jnk_105"
+  }
+}

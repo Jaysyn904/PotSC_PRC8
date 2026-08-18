@@ -1,0 +1,81 @@
+{
+  "__data_type": "UTI ",
+  "AddCost": {
+    "type": "dword",
+    "value": 6
+  },
+  "BaseItem": {
+    "type": "int",
+    "value": 74
+  },
+  "Charges": {
+    "type": "byte",
+    "value": 0
+  },
+  "Comment": {
+    "type": "cexostring",
+    "value": ""
+  },
+  "Cost": {
+    "type": "dword",
+    "value": 7
+  },
+  "Cursed": {
+    "type": "byte",
+    "value": 0
+  },
+  "DescIdentified": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "This book is a collection of maritime tales and seafaring ballads from across Faerun. One particular story catches your eye.\n\nGhost Ships:\n\nThe Sword Coast is famed for brutal battles between rival navies, pirates and merchants, sailors and the monsters of the deeps seeking to drag them down - and dragons pouncing from the skies, seeking to smash and sink or slay. Such strife never ceases.\n\nOver the centuries, thousands of vessels have been lost at sea... and not all of them lie quietly beneath the waves. Wherever sailors in taverns talk of the sea, they mention Those Who Sail Forever, then duck their heads and make warding circles with their thumbs to keep the undead from hearing and coming for them.\n\nWhile some pirates and slavers use the cloaks of night, fog, and bobbing skull-masks to pose as \"ghost ships,\" true ghost ships do sail the waters of Faerun. Spells on the hull or tainted and corrupted magical energies used on the cargo keep some such ships afloat. They sail empty, or with skeletons or zombies as crew. They may ride the waves with or without sails rigged, or wallow along waterlogged, with decks awash yet refusing to sink. Others are true phantoms: wraithlike clouds that are images of their former selves.\n\nIt's said that the sea goddess, Umberlee, uses ghost ships to bring long-drowned magic items back into the hands of those who'll take them ashore, or bear treasure tales into port to draw the greedy out into her clutches.\n\nFamous ghost ships include \"Red Prow\" of Calimport, a slave ship that sank under the weight of the gold and gems it carried. It now houses wraiths and 'weirder things' that ride folk like steeds. Perhaps most feared is \"Ravager\" of the Dread Pirate Gonchklas, a wallowing wreck of a caravel with tattered sails and a zombie and skeleton crew who storm and board every vessel they encounter."
+    }
+  },
+  "Description": {
+    "type": "cexolocstring",
+    "value": {
+      "0": ""
+    }
+  },
+  "Identified": {
+    "type": "byte",
+    "value": 1
+  },
+  "LocalizedName": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "Maritime Tales of Faerun"
+    }
+  },
+  "ModelPart1": {
+    "type": "byte",
+    "value": 4
+  },
+  "PaletteID": {
+    "type": "byte",
+    "value": 1
+  },
+  "Plot": {
+    "type": "byte",
+    "value": 0
+  },
+  "PropertiesList": {
+    "type": "list",
+    "value": []
+  },
+  "StackSize": {
+    "type": "word",
+    "value": 1
+  },
+  "Stolen": {
+    "type": "byte",
+    "value": 0
+  },
+  "Tag": {
+    "type": "cexostring",
+    "value": "trs_g_jnk_101"
+  },
+  "TemplateResRef": {
+    "type": "resref",
+    "value": "trs_g_jnk_101"
+  }
+}

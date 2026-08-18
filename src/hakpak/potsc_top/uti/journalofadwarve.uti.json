@@ -1,0 +1,81 @@
+{
+  "__data_type": "UTI ",
+  "AddCost": {
+    "type": "dword",
+    "value": 0
+  },
+  "BaseItem": {
+    "type": "int",
+    "value": 74
+  },
+  "Charges": {
+    "type": "byte",
+    "value": 0
+  },
+  "Comment": {
+    "type": "cexostring",
+    "value": ""
+  },
+  "Cost": {
+    "type": "dword",
+    "value": 1
+  },
+  "Cursed": {
+    "type": "byte",
+    "value": 0
+  },
+  "DescIdentified": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "Journal Entry - Day 1:\n   Storm-driven, the Widow's Promise foundered on unseen shoals during the night, tearing her asunder. I somehow managed to find shore amidst the tumult of the waves and am now stranded on this forsaken isle.\n-----\nJournal Entry - Day 2:\n   Beset by wild boars, I have been unable to find a safe place to rest. I have been able to procure a stout stick from amongst the driftwood and beat them off, at least. I even managed to kill one though I dare not eat the meat raw. I need to find a safe place to rest and build a fire. I see a great pillar of smoke across the shark-infested bay but I can find no means of getting there. Even so, it is reassuring to think that perhaps another sailor of the Widow's Promise has survived.\n-----\nJournal Entry - Day 3\n   I discovered a small cave, inhabited by strange, land-dwelling jellyfish. Their touch stings quite ferociously, leaving a bright red welt. Luckily, I was able to club them to death with my trusty stick, resulting in a foul-smelling ichor.\n   Using fibrous palm bark as tinder, I tried to strike a spark from a rock. It is harder than it looks and I fear this place has already taken a toll upon my strength. If only I had a flint! With some work and quick hands, however, I was able to drill my trusty stick between my hands and create an ember, however. It caught and I fed my precious stick to the resulting fire.\n   Boar meat roasts on the fire as I write this and I can see more of those strange land-jellies lurking in the shadows. They seem to fear the fire's light. Luckily I'ver gathered enough sticks to keep it burning through the night.\n-----\nJournal Entry - Day 4\n   Today has been a day of armaments. I tore the boar's leather into a sling and bashed the stone I was carrying into bullets. I've even taken another of my precious sticks and used the fire to harden its point into a spear. I have seen jaguars prowling about and I intend to kill one for a prize.\n-----\nJournal Entry - Day 6\n   Severely mauled by a jaguar, it has taken me two days to nurse my wounds and recover. I dare not let my precious fire go out, for I dearly need the rest. In my explorations, however, I spied the entrance to another cave. I suspect it leads to the far side of the island, across the bay. Judging by the plume of smoke, the fire there is large and burns continuously.\n   I had best find some means of making my fire portable if I intend to keep this new cave's inhabitants at bay. The foul-smelling ichor from the land-jellies looks flamable so perhaps I could fashion some kind of crude torch with it.\n-----\nJournal Entry - Day 7\n   I have squandered all my wood on weapons and experiments with torches. To my horror, all the driftwood that washed ashore today was sodden and useless and I've already used all the tinder I could find. With nothing left to fuel it, my precious fire has sputtered and gone out. As I write this, the last of the daylight is still keeping the land-jellies at bay. I know it will not last. I can only pray that my crude weapons will see me through the night..."
+    }
+  },
+  "Description": {
+    "type": "cexolocstring",
+    "value": {
+      "0": ""
+    }
+  },
+  "Identified": {
+    "type": "byte",
+    "value": 1
+  },
+  "LocalizedName": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "Survivor's Journal"
+    }
+  },
+  "ModelPart1": {
+    "type": "byte",
+    "value": 2
+  },
+  "PaletteID": {
+    "type": "byte",
+    "value": 54
+  },
+  "Plot": {
+    "type": "byte",
+    "value": 0
+  },
+  "PropertiesList": {
+    "type": "list",
+    "value": []
+  },
+  "StackSize": {
+    "type": "word",
+    "value": 1
+  },
+  "Stolen": {
+    "type": "byte",
+    "value": 0
+  },
+  "Tag": {
+    "type": "cexostring",
+    "value": "act1_journ_survivor"
+  },
+  "TemplateResRef": {
+    "type": "resref",
+    "value": "journalofadwarve"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "__data_type": "UTI ",
+  "AddCost": {
+    "type": "dword",
+    "value": 13
+  },
+  "BaseItem": {
+    "type": "int",
+    "value": 74
+  },
+  "Charges": {
+    "type": "byte",
+    "value": 0
+  },
+  "Comment": {
+    "type": "cexostring",
+    "value": ""
+  },
+  "Cost": {
+    "type": "dword",
+    "value": 14
+  },
+  "Cursed": {
+    "type": "byte",
+    "value": 0
+  },
+  "DescIdentified": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "This book is a collection of tales and traditional ballads from across Faerun.   One particular story catches you eye.\n\nSariah and the Ocean Strider:\n\nOnce upon a time, Sariah Badgeriver met an Ocean Strider. Sariah was fishing, as she did most every day, when she was set upon by an Ocean Strider who had moved into her river and claimed it for its own. Sariah's family had lived along that river for generations and, in her pride, she was not about to give up to home to anyone, even a ravenous, gargantuan fey...\n\nUpon further reading you find several versions of the same story. Some versions have Sariah battling the Ocean Strider to the death while others describe her tricking the Ocean Strider into relinquishing its claim on the river. In yet another version of the story, Sariah embarks on a lengthy quest on the Ocean Strider's behalf, in exchange for its promise to leave the rive and never return.\n\nWhichever way the stories unfold, one part always remains the same: In the end, Sariah Badgerriver always winds up possessing the Ocean Strider's scimitar, be it through force, trickery or as an honest boon."
+    }
+  },
+  "Description": {
+    "type": "cexolocstring",
+    "value": {
+      "0": ""
+    }
+  },
+  "Identified": {
+    "type": "byte",
+    "value": 1
+  },
+  "LocalizedName": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "Folklore of Faerun"
+    }
+  },
+  "ModelPart1": {
+    "type": "byte",
+    "value": 5
+  },
+  "PaletteID": {
+    "type": "byte",
+    "value": 1
+  },
+  "Plot": {
+    "type": "byte",
+    "value": 0
+  },
+  "PropertiesList": {
+    "type": "list",
+    "value": []
+  },
+  "StackSize": {
+    "type": "word",
+    "value": 1
+  },
+  "Stolen": {
+    "type": "byte",
+    "value": 0
+  },
+  "Tag": {
+    "type": "cexostring",
+    "value": "trs_g_jnk_102"
+  },
+  "TemplateResRef": {
+    "type": "resref",
+    "value": "trs_g_jnk_102"
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "__data_type": "UTI ",
+  "AddCost": {
+    "type": "dword",
+    "value": 1
+  },
+  "ArmorPart_Belt": {
+    "type": "byte",
+    "value": 3
+  },
+  "ArmorPart_LBicep": {
+    "type": "byte",
+    "value": 12
+  },
+  "ArmorPart_LFArm": {
+    "type": "byte",
+    "value": 1
+  },
+  "ArmorPart_LFoot": {
+    "type": "byte",
+    "value": 6
+  },
+  "ArmorPart_LHand": {
+    "type": "byte",
+    "value": 1
+  },
+  "ArmorPart_LShin": {
+    "type": "byte",
+    "value": 12
+  },
+  "ArmorPart_LShoul": {
+    "type": "byte",
+    "value": 23
+  },
+  "ArmorPart_LThigh": {
+    "type": "byte",
+    "value": 5
+  },
+  "ArmorPart_Neck": {
+    "type": "byte",
+    "value": 3
+  },
+  "ArmorPart_Pelvis": {
+    "type": "byte",
+    "value": 20
+  },
+  "ArmorPart_RBicep": {
+    "type": "byte",
+    "value": 12
+  },
+  "ArmorPart_RFArm": {
+    "type": "byte",
+    "value": 1
+  },
+  "ArmorPart_RFoot": {
+    "type": "byte",
+    "value": 6
+  },
+  "ArmorPart_RHand": {
+    "type": "byte",
+    "value": 1
+  },
+  "ArmorPart_Robe": {
+    "type": "byte",
+    "value": 6
+  },
+  "ArmorPart_RShin": {
+    "type": "byte",
+    "value": 12
+  },
+  "ArmorPart_RShoul": {
+    "type": "byte",
+    "value": 23
+  },
+  "ArmorPart_RThigh": {
+    "type": "byte",
+    "value": 5
+  },
+  "ArmorPart_Torso": {
+    "type": "byte",
+    "value": 13
+  },
+  "BaseItem": {
+    "type": "int",
+    "value": 16
+  },
+  "Charges": {
+    "type": "byte",
+    "value": 0
+  },
+  "Cloth1Color": {
+    "type": "byte",
+    "value": 32
+  },
+  "Cloth2Color": {
+    "type": "byte",
+    "value": 32
+  },
+  "Comment": {
+    "type": "cexostring",
+    "value": ""
+  },
+  "Cost": {
+    "type": "dword",
+    "value": 5320
+  },
+  "Cursed": {
+    "type": "byte",
+    "value": 0
+  },
+  "DescIdentified": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "Weary of the endless rains that seemed to follow him wherever he went, the famed gnomish navigator, Admiral Olaf Olafson developed a protective rain slicker that was as effective as it was garish. Fashioned from oiled leather and sealed with the waterproof sap of the Chultan rubber tree, Olaf continually improved the design until his unfortunate death by chafing twelve years later. Though his will demanded that he be buried in his precious oilskin, his wife bought him a proper three-piece suit for the occasion."
+    }
+  },
+  "Description": {
+    "type": "cexolocstring",
+    "value": {}
+  },
+  "Identified": {
+    "type": "byte",
+    "value": 0
+  },
+  "Leather1Color": {
+    "type": "byte",
+    "value": 32
+  },
+  "Leather2Color": {
+    "type": "byte",
+    "value": 32
+  },
+  "LocalizedName": {
+    "type": "cexolocstring",
+    "value": {
+      "0": "Admiral Olaf's Oilskin"
+    }
+  },
+  "Metal1Color": {
+    "type": "byte",
+    "value": 9
+  },
+  "Metal2Color": {
+    "type": "byte",
+    "value": 9
+  },
+  "PaletteID": {
+    "type": "byte",
+    "value": 4
+  },
+  "Plot": {
+    "type": "byte",
+    "value": 0
+  },
+  "PropertiesList": {
+    "type": "list",
+    "value": [
+      {
+        "__struct_id": 0,
+        "ChanceAppear": {
+          "type": "byte",
+          "value": 100
+        },
+        "CostTable": {
+          "type": "byte",
+          "value": 3
+        },
+        "CostValue": {
+          "type": "word",
+          "value": 8
+        },
+        "Param1": {
+          "type": "byte",
+          "value": 255
+        },
+        "Param1Value": {
+          "type": "byte",
+          "value": 0
+        },
+        "PropertyName": {
+          "type": "word",
+          "value": 15
+        },
+        "Subtype": {
+          "type": "word",
+          "value": 98
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ChanceAppear": {
+          "type": "byte",
+          "value": 100
+        },
+        "CostTable": {
+          "type": "byte",
+          "value": 7
+        },
+        "CostValue": {
+          "type": "word",
+          "value": 2
+        },
+        "Param1": {
+          "type": "byte",
+          "value": 255
+        },
+        "Param1Value": {
+          "type": "byte",
+          "value": 0
+        },
+        "PropertyName": {
+          "type": "word",
+          "value": 23
+        },
+        "Subtype": {
+          "type": "word",
+          "value": 7
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ChanceAppear": {
+          "type": "byte",
+          "value": 100
+        },
+        "CostTable": {
+          "type": "byte",
+          "value": 0
+        },
+        "CostValue": {
+          "type": "word",
+          "value": 0
+        },
+        "Param1": {
+          "type": "byte",
+          "value": 255
+        },
+        "Param1Value": {
+          "type": "byte",
+          "value": 0
+        },
+        "PropertyName": {
+          "type": "word",
+          "value": 37
+        },
+        "Subtype": {
+          "type": "word",
+          "value": 6
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ChanceAppear": {
+          "type": "byte",
+          "value": 100
+        },
+        "CostTable": {
+          "type": "byte",
+          "value": 26
+        },
+        "CostValue": {
+          "type": "word",
+          "value": 4
+        },
+        "Param1": {
+          "type": "byte",
+          "value": 255
+        },
+        "Param1Value": {
+          "type": "byte",
+          "value": 0
+        },
+        "PropertyName": {
+          "type": "word",
+          "value": 82
+        },
+        "Subtype": {
+          "type": "word",
+          "value": 79
+        }
+      }
+    ]
+  },
+  "StackSize": {
+    "type": "word",
+    "value": 1
+  },
+  "Stolen": {
+    "type": "byte",
+    "value": 0
+  },
+  "Tag": {
+    "type": "cexostring",
+    "value": "trs_u_nml_004"
+  },
+  "TemplateResRef": {
+    "type": "resref",
+    "value": "trs_u_nml_004"
+  }
+}
